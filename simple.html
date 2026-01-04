@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html class="h-100">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Smiling Prophet - Simple SPA Example Application</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" />
+  <link rel="stylesheet" type="text/css" href="./css/main.css" />
+  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/monokai-sublime.min.css" />
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/solid.css"
+    integrity="sha384-r/k8YTFqmlOaqRkZuSiE9trsrDXkh07mRaoGBMoDcmA58OHILZPsk29i2BsFng1B" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/fontawesome.css"
+    integrity="sha384-4aon80D8rXCGx9ayDt85LbyUHeMWd3UiBaWliBlJ53yzm9hqN21A+o1pqoyK04h+" crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="https://cdn.auth0.com/js/auth0-samples-theme/1.0/css/auth0-theme.min.css" />
+</head>
+
+<body class="h-100">
+  <div id="app" class="h-100 d-flex flex-column">
+
+    <div class="nav-container">
+      <nav class="navbar navbar-expand-md navbar-light bg-light">
+        <div class="container">
+          <div class="page auth-invisible">
+            <button id="qsLoginBtn" onclick="login()" class="btn btn-primary btn-margin auth-invisible hidden">
+              Login
+            </button>
+          </div>
+
+          <div class="page auth-visible">
+            <button id="qsLogoutBtn" onclick="logout()" class="btn btn-primary btn-margin auth-visible hidden">
+              Logout
+            </button>
+          </div>
+
+        </div>
+      </nav>
+    </div>
+
+    <div class="page auth-visible hidden" id="content-profile">
+      <div class="container auth-visible hidden">
+        <div class="row align-items-center profile-header auth-visible hidden">
+          <div class="col-md-2">
+            <img alt="User's profile picture" class="rounded-circle img-fluid profile-image mb-3 mb-md-0" />
+          </div>
+          <div class="col-md">
+            <h2 class="user-name"></h2>
+            <p class="lead text-muted user-email"></p>
+          </div>
+        </div>
+
+        <div class="row auth-visible hidden">
+          <pre class="rounded">
+                <code id="profile-data" class="json"></code></pre>
+        </div>
+
+        <div class="row auth-visible hidden">
+          Access Token (for use with APIs):
+          <pre class="rounded">
+                <code id="access-token" class="json"></code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js"></script>
+  <script src="./js/simple.js"></script>
+</body>
+
+</html>
